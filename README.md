@@ -6,13 +6,13 @@ Sitio estático (un solo HTML con su CSS adentro, sin build). Cloudflare Workers
 
 ## Archivos
 - `index.html`: la página, con su estilo en el `<style>` del `<head>`.
-- `fotos/`: fotos en WebP. `portada` es la de arriba, `teatro` la de la tarjeta de teatro, `recuerdo` la de "Lo que se llevan".
+- `fotos/`: fotos en WebP. `portada` es la de arriba, `teatro` la de la tarjeta de teatro, `aerea` la de la tarjeta de danza aérea.
 - `logo.webp` (logo blanco del menú), `icono.webp` (ícono de la pestaña), `og.jpg` (1200×630, la imagen al compartir el enlace).
 - Fuentes DM Sans en woff2 (licencia en `OFL.txt`).
 
-## Pendientes
-- Foto de niñas en la tela para la tarjeta de danza aérea (se agrega como `<img>` arriba del título, igual que en la tarjeta de teatro).
-- Video del primer cumpleaños, con permiso de la familia, en lugar de la foto de "Lo que se llevan".
+## Fotos y video
+- `fotos/aerea-*`: foto de la clase de danza aérea (alumna en la tela con su profesora), en la tarjeta de danza aérea.
+- `fotos/clase-teatro.mp4`: video de una clase de teatro en el escenario, sin sonido, en "Lo que se llevan". Carga solo cuando la persona llega a esa parte de la página. Cuando haya un video de un cumpleaños, se cambia este archivo y su `clase-teatro-poster.webp`.
 
 ## Búsquedas
 - `robots.txt`, `sitemap.xml` y `llms.txt` (resumen para modelos de IA).

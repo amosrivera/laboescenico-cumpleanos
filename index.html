@@ -35,7 +35,7 @@ h3{margin:0;font-size:24px;font-weight:900;letter-spacing:-.03em;line-height:1.0
 .datos{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px}.datos div{background:#f3ecff;border-radius:10px;padding:10px 12px}.datos span{display:block;color:#6b4a80}
 .incluye{font-size:15px}.nota{margin:0;font-size:14px}
 .recuerdo{padding-top:48px;padding-bottom:48px;display:flex;flex-direction:column;gap:16px}.recuerdo p{margin:0}
-.recuerdo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px}.recuerdo .grande{font-size:18px}.recuerdo .chica{font-size:14px;color:rgba(235,223,255,.75)}
+.recuerdo video{display:block;background:#300e40;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px}.recuerdo .grande{font-size:18px}.recuerdo .chica{font-size:14px;color:rgba(235,223,255,.75)}
 .detalles{padding-bottom:48px}.detalles h2{margin-bottom:12px}
 details{border-top:1px solid rgba(235,223,255,.3);padding:14px 0}details:last-of-type{border-bottom:1px solid rgba(235,223,255,.3)}
 summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}
@@ -62,7 +62,7 @@ footer{background:#ebdfff;color:#300e40;padding:48px 0}footer .w{display:flex;fl
 <main>
 <section class="experiencias" aria-labelledby="experiencia"><div class="w">
 <h2 id="experiencia">Elegí la experiencia</h2>
-<article><div class="tarjeta">
+<article><img src="fotos/aerea-800.webp" srcset="fotos/aerea-800.webp 800w, fotos/aerea-1200.webp 1200w" sizes="(min-width:560px) 520px, calc(100vw - 40px)" width="800" height="600" alt="Alumna sonriendo colgada de la tela, con su profesora al lado" loading="lazy"><div class="tarjeta">
 <h3>Danza aérea</h3>
 <p>Se suben a la tela y aprenden figuras, con las familias mirando.</p>
 <div class="datos"><div><span>Grupo</span><b>hasta 9</b></div><div><span>Duración</span><b>1 h 30 aprox.</b></div></div>
@@ -80,7 +80,7 @@ footer{background:#ebdfff;color:#300e40;padding:48px 0}footer .w{display:flex;fl
 </div></section>
 <section class="w recuerdo" aria-labelledby="recuerdo">
 <h2 id="recuerdo">Lo que se llevan</h2>
-<img src="fotos/recuerdo-800.webp" srcset="fotos/recuerdo-800.webp 800w, fotos/recuerdo-1200.webp 1200w" sizes="(min-width:560px) 520px, calc(100vw - 40px)" width="1200" height="800" alt="Niños actuando sobre el escenario" loading="lazy">
+<video data-src="fotos/clase-teatro.mp4" poster="fotos/clase-teatro-poster.webp" width="960" height="540" muted loop playsinline preload="none" aria-label="Clase de teatro sobre el escenario"></video>
 <p class="grande">Un recuerdo de su hijo o hija en escena, para guardarlo y compartirlo.</p>
 <p class="chica">En danza aérea llega en 24 a 48 horas, y en teatro en 48 a 72 horas, por un enlace de descarga.</p>
 </section>
@@ -102,4 +102,5 @@ footer{background:#ebdfff;color:#300e40;padding:48px 0}footer .w{display:flex;fl
 <p class="pie">WhatsApp 8366 9491 · <a href="https://www.instagram.com/laboratorio_escenico_/">@laboratorio_escenico_</a><br>Espacio Abierto, Las Palmas, Managua</p>
 <p class="otros"><a href="https://laboescenico.com/">Laboratorio Escénico</a><a href="https://aerea.laboescenico.com/">Clases de danza aérea</a><a href="https://teatro.laboescenico.com/">Clases de teatro</a></p>
 </div></footer>
+<script>(()=>{const v=document.querySelector("video[data-src]");if(!v)return;const go=()=>{v.src=v.dataset.src;v.play().catch(()=>{})};if(!("IntersectionObserver"in window))return go();const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.disconnect();go()}},{rootMargin:"200px"});o.observe(v)})()</script>
 </body></html>
